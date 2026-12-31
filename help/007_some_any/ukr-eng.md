@@ -46,7 +46,9 @@
   }
 </style>
 
-<h3>Все, щось, нічого</h3>
+<!-- Кожна тема починається з <h3 id="…">. Сайт показує лише ті теми, що стосуються фрази. -->
+
+<h3 id="every-no">Все, щось, нічого</h3>
 
 <table class="someAnyTbl">
   <tr>
@@ -76,12 +78,6 @@
     <td>anywhere<br><span class="someAnyGray">будь-де, десь</span></td>
     <td>nowhere<br><span class="someAnyGray">ніде</span></td>
   </tr>
-  <tr>
-    <td>Час</td>
-    <td>always<br><span class="someAnyGray">завжди</span></td>
-    <td colspan="2">sometimes<br><span class="someAnyGray">іноді</span></td>
-    <td>never<br><span class="someAnyGray">ніколи</span></td>
-  </tr>
 </table>
 
 <p>Приклади:</p>
@@ -89,21 +85,27 @@
   <li>He sees <b>everybody</b> = він бачить усіх</li>
   <li>We bought <b>everything</b> = ми купили все</li>
   <li>He speaks to <b>somebody</b> = він говорить з кимось</li>
-  <li>I saw him <b>somewhere</b> = я десь його бачив</li>
-  <li><b>Anyone</b> can help you = будь-хто може тобі допомогти</li>
   <li>You can buy it <b>anywhere</b> = ти можеш купити це будь-де</li>
 </ul>
 
-<h3>Місце в реченні</h3>
+<h3 id="always">Always, sometimes, never</h3>
 
-<p>Слова про час (always, sometimes, never) зазвичай стоять <b>перед дієсловом</b>, а решта частіше стоїть <b>після дієслова</b>:</p>
+<table class="someAnyTbl">
+  <tr>
+    <td>always<br><span class="someAnyGray">завжди</span></td>
+    <td>sometimes<br><span class="someAnyGray">іноді</span></td>
+    <td>never<br><span class="someAnyGray">ніколи</span></td>
+  </tr>
+</table>
+
+<p>Ці слова зазвичай стоять <b>перед дієсловом</b>:</p>
 <ul>
   <li>I <b>always</b> tell the truth = я завжди кажу правду</li>
   <li>You will <b>sometimes</b> hear them = ти іноді будеш їх чути</li>
-  <li>I saw <b>someone</b> there = я бачив там когось</li>
+  <li>I <b>never</b> eat meat = я ніколи не їм м'яса</li>
 </ul>
 
-<h3>Some чи any?</h3>
+<h3 id="some-any">Some чи any?</h3>
 
 <p>Українською слова з some і any часто перекладаються однаково. <b>Some</b> означає «якийсь», а <b>any</b> означає «будь-який».</p>
 <ul>
@@ -120,7 +122,7 @@
   <li>I see <b>something</b> interesting there = я бачу там щось цікаве</li>
 </ul>
 
-<h3>Тільки одне заперечення</h3>
+<h3 id="negation">Тільки одне заперечення</h3>
 
 <p>Українською кажуть «я <b>не</b> сказав йому <b>нічого</b> поганого», тобто заперечень два. В англійському реченні заперечення може бути лише одне:</p>
 <ul>
@@ -133,9 +135,10 @@
 <ul>
   <li>There is <b>nothing</b> interesting here = тут немає нічого цікавого</li>
   <li><b>Nobody</b> cares about my plans = нікого не цікавлять мої плани</li>
+  <li>He <b>never</b> tells me <b>anything</b> = він ніколи нічого мені не розповідає</li>
 </ul>
 
-<h3>Дієслово в однині</h3>
+<h3 id="singular">Дієслово в однині</h3>
 
 <p>Після everybody, everyone, somebody, someone, anybody, anyone, nobody і no one дієслово стоїть в однині, як після he або she:</p>
 <ul>

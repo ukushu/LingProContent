@@ -31,77 +31,82 @@
   }
 </style>
 
-<h3>Ступені порівняння прикметників</h3>
+<!-- Кожна тема починається з <h3 id="…">. Сайт показує лише ті теми, що стосуються фрази. -->
 
-<p>Прикметник відповідає на питання «який? яка? яке? які?» і описує іменник.</p>
-<ul>
-  <li>A good boy = хороший хлопчик <span class="comparisonGray">(який?)</span></li>
-  <li>An interesting book = цікава книга <span class="comparisonGray">(яка?)</span></li>
-</ul>
+<h3 id="comparative">Вищий ступінь: older, more interesting</h3>
 
-<p>Прикметник має три ступені порівняння:</p>
-<ul>
-  <li><b>звичайний</b>: довгий</li>
-  <li><b>вищий</b>: довший, або більш довгий</li>
-  <li><b>найвищий</b>: найдовший, або найбільш довгий</li>
-</ul>
-
-<p>В англійській мові вищий і найвищий ступені утворюються двома способами:</p>
-<ul>
-  <li><b>вищий</b>: закінчення <span class="comparisonRed">-er</span> або слово <span class="comparisonRed">more</span></li>
-  <li><b>найвищий</b>: закінчення <span class="comparisonRed">-est</span> або слово <span class="comparisonRed">most</span></li>
-</ul>
+<p>Коли порівнюють двох: «старший», «цікавіший». Слово «за» або «ніж» = <b>than</b>.</p>
 
 <table class="comparisonTbl">
   <tr>
     <th></th>
     <th>Звичайний</th>
     <th>Вищий</th>
-    <th>Найвищий</th>
   </tr>
   <tr>
     <td>Короткі<br><span class="comparisonGray">(один склад)</span></td>
-    <td>low<br>old<br>short<br>small</td>
-    <td>low<span class="comparisonRed">er</span><br>old<span class="comparisonRed">er</span><br>short<span class="comparisonRed">er</span><br>small<span class="comparisonRed">er</span></td>
-    <td><span class="comparisonRed">the</span> low<span class="comparisonRed">est</span><br><span class="comparisonRed">the</span> old<span class="comparisonRed">est</span><br><span class="comparisonRed">the</span> short<span class="comparisonRed">est</span><br><span class="comparisonRed">the</span> small<span class="comparisonRed">est</span></td>
+    <td>old<br>short</td>
+    <td>old<span class="comparisonRed">er</span><br>short<span class="comparisonRed">er</span></td>
   </tr>
   <tr>
-    <td>Два склади, в кінці -y<br><span class="comparisonGray">(y змінюється на i)</span></td>
+    <td>В кінці -y<br><span class="comparisonGray">(y змінюється на i)</span></td>
     <td>easy<br>tasty</td>
     <td>eas<span class="comparisonRed">ier</span><br>tast<span class="comparisonRed">ier</span></td>
-    <td><span class="comparisonRed">the</span> eas<span class="comparisonRed">iest</span><br><span class="comparisonRed">the</span> tast<span class="comparisonRed">iest</span></td>
   </tr>
   <tr>
     <td>Довгі<br><span class="comparisonGray">(багато складів)</span></td>
     <td>beautiful<br>interesting</td>
     <td><span class="comparisonRed">more</span> beautiful<br><span class="comparisonRed">more</span> interesting</td>
-    <td><span class="comparisonRed">the most</span> beautiful<br><span class="comparisonRed">the most</span> interesting</td>
   </tr>
   <tr>
-    <td rowspan="3">Винятки</td>
-    <td>good<br><span class="comparisonGray">хороший</span></td>
-    <td><span class="comparisonRed">better</span><br><span class="comparisonGray">кращий</span></td>
-    <td><span class="comparisonRed">the best</span><br><span class="comparisonGray">найкращий</span></td>
-  </tr>
-  <tr>
-    <td>bad<br><span class="comparisonGray">поганий</span></td>
-    <td><span class="comparisonRed">worse</span><br><span class="comparisonGray">гірший</span></td>
-    <td><span class="comparisonRed">the worst</span><br><span class="comparisonGray">найгірший</span></td>
-  </tr>
-  <tr>
-    <td>much / many<br><span class="comparisonGray">багато</span></td>
-    <td><span class="comparisonRed">more</span><br><span class="comparisonGray">більше</span></td>
-    <td><span class="comparisonRed">the most</span><br><span class="comparisonGray">найбільше</span></td>
+    <td>Винятки</td>
+    <td>good<br>bad<br>much / many</td>
+    <td><span class="comparisonRed">better</span> <span class="comparisonGray">кращий</span><br><span class="comparisonRed">worse</span> <span class="comparisonGray">гірший</span><br><span class="comparisonRed">more</span> <span class="comparisonGray">більше</span></td>
   </tr>
 </table>
 
 <p>Приклади:</p>
 <ul>
   <li>He is <b>older</b> than you = він старший за тебе</li>
-  <li>My jeans are <b>shorter</b> than my pants = мої джинси коротші за мої штани</li>
   <li>Her story is <b>more interesting</b> = її історія цікавіша</li>
   <li>Mercedes is <b>more expensive</b> than Ford = Мерседес дорожчий за Форд</li>
-  <li>He bought <b>the most expensive</b> wine = він купив найдорожче вино</li>
+</ul>
+
+<h3 id="superlative">Найвищий ступінь: the oldest, the most interesting</h3>
+
+<p>Коли хтось або щось «най-»: «найстарший», «найцікавіший». Перед таким словом стоїть <b>the</b>.</p>
+
+<table class="comparisonTbl">
+  <tr>
+    <th></th>
+    <th>Звичайний</th>
+    <th>Найвищий</th>
+  </tr>
+  <tr>
+    <td>Короткі<br><span class="comparisonGray">(один склад)</span></td>
+    <td>old<br>short</td>
+    <td><span class="comparisonRed">the</span> old<span class="comparisonRed">est</span><br><span class="comparisonRed">the</span> short<span class="comparisonRed">est</span></td>
+  </tr>
+  <tr>
+    <td>В кінці -y<br><span class="comparisonGray">(y змінюється на i)</span></td>
+    <td>easy<br>tasty</td>
+    <td><span class="comparisonRed">the</span> eas<span class="comparisonRed">iest</span><br><span class="comparisonRed">the</span> tast<span class="comparisonRed">iest</span></td>
+  </tr>
+  <tr>
+    <td>Довгі<br><span class="comparisonGray">(багато складів)</span></td>
+    <td>beautiful<br>interesting</td>
+    <td><span class="comparisonRed">the most</span> beautiful<br><span class="comparisonRed">the most</span> interesting</td>
+  </tr>
+  <tr>
+    <td>Винятки</td>
+    <td>good<br>bad<br>much / many</td>
+    <td><span class="comparisonRed">the best</span> <span class="comparisonGray">найкращий</span><br><span class="comparisonRed">the worst</span> <span class="comparisonGray">найгірший</span><br><span class="comparisonRed">the most</span> <span class="comparisonGray">найбільше</span></td>
+  </tr>
+</table>
+
+<p>Приклади:</p>
+<ul>
   <li>I am <b>the best</b> = я найкращий</li>
+  <li>He bought <b>the most expensive</b> wine = він купив найдорожче вино</li>
   <li>It was <b>the best</b> day in my life = це був найкращий день у моєму житті</li>
 </ul>
