@@ -1,6 +1,6 @@
 <style>
   table {
-    bsplit-collapse: collapse;
+    border-collapse: collapse;
   }
 
   table.splitTbl th {
@@ -8,7 +8,7 @@
   }
 
   table.splitTbl td {
-    bsplit: 1px solid white;
+    border: 1px solid white;
     padding: 5px 8px;
     vertical-align: middle;
   }

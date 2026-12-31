@@ -47,13 +47,13 @@
   <tr>
     <td>the</td>
     <td class="grayText">that</td>
-    <td>той конкретний предмет / та конкретна конкретна група предметів</td>
+    <td>той конкретний предмет / та конкретна група предметів</td>
     <td class="grayText">Коли співбесідник розуміє, про який саме конкретний предмет(або конкретну групу предметів) йде мова.</td>
   </tr>
 </table>
 
 <p>Приклад:</p>
-<p class="smallGrayArticleText"> На столі лежить 5 ручок: 4 червоних і 1 синя</p> 
+<p class="smallGrayArticleText"> На столі лежить 5 ручок: 4 червоні і 1 синя</p> 
 <ul>
   <li>Give me a pen = дай мені ручку <a class="smallGrayArticleText">(будь-яку - колір не грає ролі)</a></li>
   <li>Give me the blue pen = дай мені синю ручку <a class="smallGrayArticleText">(ту конкретну - синю)</a></li>

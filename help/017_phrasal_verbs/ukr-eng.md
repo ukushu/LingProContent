@@ -1,6 +1,6 @@
 <style>
   table {
-    bphrasal-collapse: collapse;
+    border-collapse: collapse;
   }
 
   table.phrasalTbl th {
@@ -8,7 +8,7 @@
   }
 
   table.phrasalTbl td {
-    bphrasal: 1px solid white;
+    border: 1px solid white;
     padding: 5px 8px;
     vertical-align: middle;
   }

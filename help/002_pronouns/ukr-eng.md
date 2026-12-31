@@ -83,7 +83,7 @@
   <td class="noLeftBorder">They</td>
   <td class="pronoun noRightBorder">Їх</td>
   <td class="noLeftBorder">Them</td>
-  <td class="pronoun noRightBorder">Ним</td>
+  <td class="pronoun noRightBorder">Їм</td>
   <td class="noLeftBorder">Them</td>
 </tr>
 <tr>
